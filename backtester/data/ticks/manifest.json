@@ -382,5 +382,581 @@
   "last_ms": 1794563895932,
   "sha256": "333b16b7e62983e123f2e754d3ef7d14d0d00f6d63dbc52d37b6ca429b7109a1",
   "ticks": 18146
+ },
+ "2026-11-16/BANKNIFTY": {
+  "day": "2026-11-16",
+  "first_ms": 1794800700214,
+  "index": "BANKNIFTY",
+  "last_ms": 1794823181244,
+  "sha256": "97c4862f991e8ba0d542b6c7f21166515d1e724d8e854236420e1368df3ed770",
+  "ticks": 78963
+ },
+ "2026-11-16/FINNIFTY": {
+  "day": "2026-11-16",
+  "first_ms": 1794800700214,
+  "index": "FINNIFTY",
+  "last_ms": 1794823181244,
+  "sha256": "14d2b0a398bee3300b55461168f9ed5cf5e359a1186ffbea5671c23339598579",
+  "ticks": 79464
+ },
+ "2026-11-16/MIDCPNIFTY": {
+  "day": "2026-11-16",
+  "first_ms": 1794800700215,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1794823181247,
+  "sha256": "cc5f69d07a522b7502b2b2763dfa978383f9dd1453ac33bed770c512f9dd9b3e",
+  "ticks": 75110
+ },
+ "2026-11-16/NIFTY": {
+  "day": "2026-11-16",
+  "first_ms": 1794800700091,
+  "index": "NIFTY",
+  "last_ms": 1794823153271,
+  "sha256": "43043b592c39b0cd0360b2a54b4c5275330612a981744b3a0177b0969bd2b13e",
+  "ticks": 189398
+ },
+ "2026-11-16/NIFTYNXT50": {
+  "day": "2026-11-16",
+  "first_ms": 1794800700213,
+  "index": "NIFTYNXT50",
+  "last_ms": 1794823271034,
+  "sha256": "ec3c19e9ea5e677d53099573a0cc0024d82cf8b5b02e67b6021a0f5d1823b5dc",
+  "ticks": 84319
+ },
+ "2026-11-16/SENSEX": {
+  "day": "2026-11-16",
+  "first_ms": 1794800700742,
+  "index": "SENSEX",
+  "last_ms": 1794823349633,
+  "sha256": "249e4d22b8cf3c8d9e110ac9d10462ca8c40c6b1cd8085aa1e75911f200ca9cd",
+  "ticks": 19843
+ },
+ "2026-11-17/BANKNIFTY": {
+  "day": "2026-11-17",
+  "first_ms": 1794887100547,
+  "index": "BANKNIFTY",
+  "last_ms": 1794909736979,
+  "sha256": "dc6ef2c11fde348c1d74601f198b98fd23c089cc75292ecbdfe516503cf86708",
+  "ticks": 80276
+ },
+ "2026-11-17/FINNIFTY": {
+  "day": "2026-11-17",
+  "first_ms": 1794887100584,
+  "index": "FINNIFTY",
+  "last_ms": 1794909736979,
+  "sha256": "6fc21bb45a458a48c869812b977b6c694d3947caddb7cb48edf044eb863febd3",
+  "ticks": 79913
+ },
+ "2026-11-17/MIDCPNIFTY": {
+  "day": "2026-11-17",
+  "first_ms": 1794887100584,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1794909736979,
+  "sha256": "b33c8d50362b26c58aa1f5880db27ba8b01914335640bb3a2af05ad128c713f9",
+  "ticks": 74050
+ },
+ "2026-11-17/NIFTY": {
+  "day": "2026-11-17",
+  "first_ms": 1794887100331,
+  "index": "NIFTY",
+  "last_ms": 1794909736979,
+  "sha256": "23900efb0dc9dd9b19fb7416034c7974f765c8fa8802c0aa4960eac1be8e14c2",
+  "ticks": 190570
+ },
+ "2026-11-17/NIFTYNXT50": {
+  "day": "2026-11-17",
+  "first_ms": 1794887100547,
+  "index": "NIFTYNXT50",
+  "last_ms": 1794909736979,
+  "sha256": "70c9fb053300d774dd1075fce18ba0736fc40a8f936d97e84b3bc25001440ce7",
+  "ticks": 85637
+ },
+ "2026-11-17/SENSEX": {
+  "day": "2026-11-17",
+  "first_ms": 1794887100593,
+  "index": "SENSEX",
+  "last_ms": 1794909736979,
+  "sha256": "080582e4a22287db7f7fa93391e29217531819aa355bf34465c69b2035a0c190",
+  "ticks": 19160
+ },
+ "2026-11-18/BANKNIFTY": {
+  "day": "2026-11-18",
+  "first_ms": 1794973500373,
+  "index": "BANKNIFTY",
+  "last_ms": 1794995956164,
+  "sha256": "feee5ba284dbbbf8ed349945dd6c225308d41964b9b488ccab8e2a2274978587",
+  "ticks": 78945
+ },
+ "2026-11-18/FINNIFTY": {
+  "day": "2026-11-18",
+  "first_ms": 1794973500373,
+  "index": "FINNIFTY",
+  "last_ms": 1794995956165,
+  "sha256": "acfa2c4030ddf0c1aa4128abd0b76d8d7664702ea5d33edf7276feb243fec343",
+  "ticks": 80061
+ },
+ "2026-11-18/MIDCPNIFTY": {
+  "day": "2026-11-18",
+  "first_ms": 1794973500672,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1794995956165,
+  "sha256": "18369fbd31e7653221c8793e8c44c9872623c32e5ab9fd9a43c99347f85adb78",
+  "ticks": 73081
+ },
+ "2026-11-18/NIFTY": {
+  "day": "2026-11-18",
+  "first_ms": 1794973500107,
+  "index": "NIFTY",
+  "last_ms": 1794995928272,
+  "sha256": "f3a83b91bfebfe97c4eb2591708eac5a2be8d71a2001a3fda07a0451fa24278d",
+  "ticks": 187393
+ },
+ "2026-11-18/NIFTYNXT50": {
+  "day": "2026-11-18",
+  "first_ms": 1794973500372,
+  "index": "NIFTYNXT50",
+  "last_ms": 1794996068935,
+  "sha256": "75c8105d1a271b52903558659ef9d50ed81585ff061939a26162e8e6b694adbc",
+  "ticks": 85552
+ },
+ "2026-11-18/SENSEX": {
+  "day": "2026-11-18",
+  "first_ms": 1794973500951,
+  "index": "SENSEX",
+  "last_ms": 1794995951608,
+  "sha256": "46c257aa5f752ca3c76ac149a1f5cd425b995b4da0d7dd67281557ad54550e41",
+  "ticks": 19513
+ },
+ "2026-11-19/BANKNIFTY": {
+  "day": "2026-11-19",
+  "first_ms": 1795059900380,
+  "index": "BANKNIFTY",
+  "last_ms": 1795082367251,
+  "sha256": "1bb6fc07ba68dc4ffcfcb72e98100d4b8c6a9438fc0daceeb7b686c9673dc6f5",
+  "ticks": 80241
+ },
+ "2026-11-19/FINNIFTY": {
+  "day": "2026-11-19",
+  "first_ms": 1795059900380,
+  "index": "FINNIFTY",
+  "last_ms": 1795082367251,
+  "sha256": "4d1bb0b3c874ac058aacab4cda4e2891e126f94576775322e7aecd3deffe47c6",
+  "ticks": 79444
+ },
+ "2026-11-19/MIDCPNIFTY": {
+  "day": "2026-11-19",
+  "first_ms": 1795059900380,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1795082367251,
+  "sha256": "a0c1378504272e361e9776f86ddfeb342c4f09bfbed5c04060add2ee8eae84fd",
+  "ticks": 77379
+ },
+ "2026-11-19/NIFTY": {
+  "day": "2026-11-19",
+  "first_ms": 1795059900303,
+  "index": "NIFTY",
+  "last_ms": 1795082339298,
+  "sha256": "1f885f728eaa13021888551d37a7f307d62f4b6b71aef2db5aa72fe3e448bb77",
+  "ticks": 190566
+ },
+ "2026-11-19/NIFTYNXT50": {
+  "day": "2026-11-19",
+  "first_ms": 1795059900380,
+  "index": "NIFTYNXT50",
+  "last_ms": 1795082467535,
+  "sha256": "bdbd52f38197a6a98949910a47d171075e9d7ebdc3949b9482437756fc6bf0bd",
+  "ticks": 85553
+ },
+ "2026-11-19/SENSEX": {
+  "day": "2026-11-19",
+  "first_ms": 1795059900388,
+  "index": "SENSEX",
+  "last_ms": 1795082384571,
+  "sha256": "21b574d579d4ee97de06cf0e962541518eb628d411cd5e7f129f49fefe3c5b7e",
+  "ticks": 20122
+ },
+ "2026-11-20/BANKNIFTY": {
+  "day": "2026-11-20",
+  "first_ms": 1795146300808,
+  "index": "BANKNIFTY",
+  "last_ms": 1795168711124,
+  "sha256": "0abd1ae061930d8a6beba538d0ee78f23755e7899ec6057562dc527a22786083",
+  "ticks": 83735
+ },
+ "2026-11-20/FINNIFTY": {
+  "day": "2026-11-20",
+  "first_ms": 1795146300791,
+  "index": "FINNIFTY",
+  "last_ms": 1795168711125,
+  "sha256": "bd9e2a77f5a3925323a5c9efd4ee852608af682ad1adbdde8026044b000a7d0e",
+  "ticks": 82550
+ },
+ "2026-11-20/MIDCPNIFTY": {
+  "day": "2026-11-20",
+  "first_ms": 1795146300792,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1795168711128,
+  "sha256": "07705d74c97b3c18c057555b5ad3854dff9d6d8fb6156cf5f143f616872de2ab",
+  "ticks": 78711
+ },
+ "2026-11-20/NIFTY": {
+  "day": "2026-11-20",
+  "first_ms": 1795146300023,
+  "index": "NIFTY",
+  "last_ms": 1795168683334,
+  "sha256": "a2f17af54f40d1fb06acdaa826f65eb88bcab90508e9a9e135897ad8c280b57b",
+  "ticks": 197716
+ },
+ "2026-11-20/NIFTYNXT50": {
+  "day": "2026-11-20",
+  "first_ms": 1795146300808,
+  "index": "NIFTYNXT50",
+  "last_ms": 1795168875158,
+  "sha256": "203824d83351d795d6c37521c90d6c41d7f7274771200eb53678a5010bfabdca",
+  "ticks": 86049
+ },
+ "2026-11-20/SENSEX": {
+  "day": "2026-11-20",
+  "first_ms": 1795146300809,
+  "index": "SENSEX",
+  "last_ms": 1795168693826,
+  "sha256": "84d867d1d16e06adf843be6d54de620ac5cb5447224328db37ba028e0b6b2a9b",
+  "ticks": 20527
+ },
+ "2026-11-23/BANKNIFTY": {
+  "day": "2026-11-23",
+  "first_ms": 1795405500094,
+  "index": "BANKNIFTY",
+  "last_ms": 1795428002082,
+  "sha256": "65a884ec2d9cbfc9452bbb54969720618bc300aa035e5b73cd3cf20fcb909461",
+  "ticks": 82005
+ },
+ "2026-11-23/FINNIFTY": {
+  "day": "2026-11-23",
+  "first_ms": 1795405500094,
+  "index": "FINNIFTY",
+  "last_ms": 1795428002086,
+  "sha256": "8d81d3dd89cd88a74d989c1b5d0f78fc1e8ca2f180fd3028566b19f50cc779c6",
+  "ticks": 81698
+ },
+ "2026-11-23/MIDCPNIFTY": {
+  "day": "2026-11-23",
+  "first_ms": 1795405501492,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1795428002087,
+  "sha256": "650cfe18fdabbbc8d5597f77e9b5d491ca9f5d1ffa663710f7117a6edabd37b5",
+  "ticks": 78218
+ },
+ "2026-11-23/NIFTY": {
+  "day": "2026-11-23",
+  "first_ms": 1795405500027,
+  "index": "NIFTY",
+  "last_ms": 1795428002035,
+  "sha256": "28b2ed7d7b1e0dfbaa8b0951be7794910ede8aa675e017a32993c995612f5401",
+  "ticks": 194392
+ },
+ "2026-11-23/NIFTYNXT50": {
+  "day": "2026-11-23",
+  "first_ms": 1795405500093,
+  "index": "NIFTYNXT50",
+  "last_ms": 1795428079098,
+  "sha256": "6cf1d271996f331dd6afd4d788105132f766b75d361baf1335064557adb40cdc",
+  "ticks": 85291
+ },
+ "2026-11-23/SENSEX": {
+  "day": "2026-11-23",
+  "first_ms": 1795405501532,
+  "index": "SENSEX",
+  "last_ms": 1795427975929,
+  "sha256": "e602ffdaf8f095bae14628e95043ff42b1fda6bab6b5886f82c98a69c75e50d7",
+  "ticks": 20613
+ },
+ "2026-11-25/BANKNIFTY": {
+  "day": "2026-11-25",
+  "first_ms": 1795578300240,
+  "index": "BANKNIFTY",
+  "last_ms": 1795600777180,
+  "sha256": "3c864248cf9371a1d4c076a9534098af3078646b8573923e14c13ebe51be1808",
+  "ticks": 82136
+ },
+ "2026-11-25/FINNIFTY": {
+  "day": "2026-11-25",
+  "first_ms": 1795578300242,
+  "index": "FINNIFTY",
+  "last_ms": 1795600777182,
+  "sha256": "a35315b581ef05e8c7c75cb9d33f72e1393c40c76f1641fc731d5072ac7b3562",
+  "ticks": 83194
+ },
+ "2026-11-25/MIDCPNIFTY": {
+  "day": "2026-11-25",
+  "first_ms": 1795578300249,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1795600777185,
+  "sha256": "854dfe4540c19ed33c2149b7808b91ee5907ac6699d0299b250ccd1d54fa4db9",
+  "ticks": 78155
+ },
+ "2026-11-25/NIFTY": {
+  "day": "2026-11-25",
+  "first_ms": 1795578300119,
+  "index": "NIFTY",
+  "last_ms": 1795600777098,
+  "sha256": "c6520da1d6ecf042a019360fd3487c747c11806b0aacb7880180c0e4dcfd5acf",
+  "ticks": 198650
+ },
+ "2026-11-25/NIFTYNXT50": {
+  "day": "2026-11-25",
+  "first_ms": 1795578300239,
+  "index": "NIFTYNXT50",
+  "last_ms": 1795600889467,
+  "sha256": "77100bac818ce4252940434aa4f052ee1c77cf20ad1e8dcce8200589e8fcffac",
+  "ticks": 86450
+ },
+ "2026-11-25/SENSEX": {
+  "day": "2026-11-25",
+  "first_ms": 1795578300117,
+  "index": "SENSEX",
+  "last_ms": 1795600764357,
+  "sha256": "b4eb22b8bf253d3c3dc51c18dc252b7cb976fe4c13db5fb3c8a70f3ce52b692f",
+  "ticks": 21017
+ },
+ "2026-11-26/BANKNIFTY": {
+  "day": "2026-11-26",
+  "first_ms": 1795664700535,
+  "index": "BANKNIFTY",
+  "last_ms": 1795687144181,
+  "sha256": "a1cec02825567ec61e165c37e3ff9f998a0f37bd843e390d38215af717087b7a",
+  "ticks": 79799
+ },
+ "2026-11-26/FINNIFTY": {
+  "day": "2026-11-26",
+  "first_ms": 1795664700535,
+  "index": "FINNIFTY",
+  "last_ms": 1795687144181,
+  "sha256": "d581aee091638a02c7a4f644efc61cf29ac69691431f840e4431b08644de51d8",
+  "ticks": 81923
+ },
+ "2026-11-26/MIDCPNIFTY": {
+  "day": "2026-11-26",
+  "first_ms": 1795664700535,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1795687144182,
+  "sha256": "1fd762ce19df0cc56483aaffb912fa16d16d30159e0f3ba253d7877508fb6512",
+  "ticks": 76384
+ },
+ "2026-11-26/NIFTY": {
+  "day": "2026-11-26",
+  "first_ms": 1795664700530,
+  "index": "NIFTY",
+  "last_ms": 1795687144071,
+  "sha256": "e0576cff1f7c966af35e91de0e4ce9c87bee4385e88e9feb75db407af6388fbc",
+  "ticks": 195228
+ },
+ "2026-11-26/NIFTYNXT50": {
+  "day": "2026-11-26",
+  "first_ms": 1795664700535,
+  "index": "NIFTYNXT50",
+  "last_ms": 1795687287480,
+  "sha256": "79d1c48b594c4292ba79a38237dae3063473d52d412bc12c33c3d0da85ea69b0",
+  "ticks": 85565
+ },
+ "2026-11-26/SENSEX": {
+  "day": "2026-11-26",
+  "first_ms": 1795664700272,
+  "index": "SENSEX",
+  "last_ms": 1795687161944,
+  "sha256": "1dd3eddc5e287c6b8a038676cf8d1d43d473efc037af9f89d4386a1f3dac7749",
+  "ticks": 19904
+ },
+ "2026-11-27/BANKNIFTY": {
+  "day": "2026-11-27",
+  "first_ms": 1795751100804,
+  "index": "BANKNIFTY",
+  "last_ms": 1795773578188,
+  "sha256": "ac72d860753ce1c4ca02b1db4fd388cc0dd4fdd8106856524047fd6bcf04380f",
+  "ticks": 79593
+ },
+ "2026-11-27/FINNIFTY": {
+  "day": "2026-11-27",
+  "first_ms": 1795751100804,
+  "index": "FINNIFTY",
+  "last_ms": 1795773578189,
+  "sha256": "5cef9764400d93a3f76f7b5aa712cfa42291c8f40c78e12f06c87e386a633cfc",
+  "ticks": 81037
+ },
+ "2026-11-27/MIDCPNIFTY": {
+  "day": "2026-11-27",
+  "first_ms": 1795751100805,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1795773578191,
+  "sha256": "62dc7f6dbe9b763fbb523bdeccf32db996708851b6e1800dec0f49725b59a55d",
+  "ticks": 75461
+ },
+ "2026-11-27/NIFTY": {
+  "day": "2026-11-27",
+  "first_ms": 1795751100774,
+  "index": "NIFTY",
+  "last_ms": 1795773578096,
+  "sha256": "c8b3a6a27cc57f746e552c675b42a9db201d13ef47b47aff89541e544dbabb27",
+  "ticks": 190659
+ },
+ "2026-11-27/NIFTYNXT50": {
+  "day": "2026-11-27",
+  "first_ms": 1795751100804,
+  "index": "NIFTYNXT50",
+  "last_ms": 1795773696749,
+  "sha256": "6c44cff39fc694bc0b02eec380d41cff5f58e6a95647d97a0f29c7f333a5435b",
+  "ticks": 85961
+ },
+ "2026-11-27/SENSEX": {
+  "day": "2026-11-27",
+  "first_ms": 1795751101063,
+  "index": "SENSEX",
+  "last_ms": 1795773493633,
+  "sha256": "799c8294e0505bf2f2ac0cb8714ba6d80735cdcad11894991ac22f90213c0993",
+  "ticks": 19732
+ },
+ "2026-11-30/BANKNIFTY": {
+  "day": "2026-11-30",
+  "first_ms": 1796010300235,
+  "index": "BANKNIFTY",
+  "last_ms": 1796032801214,
+  "sha256": "5293b8fb31115bb86ae66b7020cc017a369cd3551345f57ae211cf7af43d3ae5",
+  "ticks": 80777
+ },
+ "2026-11-30/FINNIFTY": {
+  "day": "2026-11-30",
+  "first_ms": 1796010300236,
+  "index": "FINNIFTY",
+  "last_ms": 1796032801214,
+  "sha256": "1a3a946ede77a0c5a339f4ac3f3888258fc85d968fbdae71d71e7bb1161d5cc6",
+  "ticks": 80408
+ },
+ "2026-11-30/MIDCPNIFTY": {
+  "day": "2026-11-30",
+  "first_ms": 1796010300239,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1796032801214,
+  "sha256": "5ce307b9fec12fad5297c2ec8ef3d656b1609ea095c343dc896837b3c775a828",
+  "ticks": 76803
+ },
+ "2026-11-30/NIFTY": {
+  "day": "2026-11-30",
+  "first_ms": 1796010300090,
+  "index": "NIFTY",
+  "last_ms": 1796032801082,
+  "sha256": "04360257c1f33101b6e3680f90de48aaf63bd84691590f51ada5221ede4cb2b0",
+  "ticks": 190331
+ },
+ "2026-11-30/NIFTYNXT50": {
+  "day": "2026-11-30",
+  "first_ms": 1796010300235,
+  "index": "NIFTYNXT50",
+  "last_ms": 1796032868965,
+  "sha256": "ec69001badbf0ce735549b4598e9324f5d6e7a3ca525145ca80a54ccc247401a",
+  "ticks": 86956
+ },
+ "2026-11-30/SENSEX": {
+  "day": "2026-11-30",
+  "first_ms": 1796010300147,
+  "index": "SENSEX",
+  "last_ms": 1796032749363,
+  "sha256": "44ef005d8879edc9df467327070c826b45845475dd513f81cc23bdf5e60a12bd",
+  "ticks": 19613
+ },
+ "2026-12-01/BANKNIFTY": {
+  "day": "2026-12-01",
+  "first_ms": 1796096700450,
+  "index": "BANKNIFTY",
+  "last_ms": 1796119113045,
+  "sha256": "b8345df0218a15728e5c59eb9dad4065d814017085a1d4d5f197fb946a2da0b0",
+  "ticks": 79670
+ },
+ "2026-12-01/FINNIFTY": {
+  "day": "2026-12-01",
+  "first_ms": 1796096700450,
+  "index": "FINNIFTY",
+  "last_ms": 1796119113046,
+  "sha256": "b41d9399ed2ec2bcc9c04193f2cb1dbbe339e73def0bbd20047cd9e24f2fefe1",
+  "ticks": 80233
+ },
+ "2026-12-01/MIDCPNIFTY": {
+  "day": "2026-12-01",
+  "first_ms": 1796096700450,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1796119113048,
+  "sha256": "b1d299f290327e62f5d93dfdad9d4ab05e1e86a6fea3805485f99362f1baf48c",
+  "ticks": 76346
+ },
+ "2026-12-01/NIFTY": {
+  "day": "2026-12-01",
+  "first_ms": 1796096700011,
+  "index": "NIFTY",
+  "last_ms": 1796119113015,
+  "sha256": "786edd856ceeb3157147c48af9b43bedaa4444aa9f1c30390523f4528ca80e5b",
+  "ticks": 190864
+ },
+ "2026-12-01/NIFTYNXT50": {
+  "day": "2026-12-01",
+  "first_ms": 1796096700450,
+  "index": "NIFTYNXT50",
+  "last_ms": 1796119275080,
+  "sha256": "728d9b3a0400b9626ea452a9479ef0d9056f144e85c94417b421741ce6133976",
+  "ticks": 85545
+ },
+ "2026-12-01/SENSEX": {
+  "day": "2026-12-01",
+  "first_ms": 1796096700091,
+  "index": "SENSEX",
+  "last_ms": 1796119176010,
+  "sha256": "f22d58b3eb4beae0b496af096f8e5885296ea0c236aec0c8465a815a62b5d66a",
+  "ticks": 19063
+ },
+ "2026-12-02/BANKNIFTY": {
+  "day": "2026-12-02",
+  "first_ms": 1796183100770,
+  "index": "BANKNIFTY",
+  "last_ms": 1796205515147,
+  "sha256": "76a731e429001e443761dc78c8257380ac139deca4a043d63f4c62e7ea174f03",
+  "ticks": 74532
+ },
+ "2026-12-02/FINNIFTY": {
+  "day": "2026-12-02",
+  "first_ms": 1796183100770,
+  "index": "FINNIFTY",
+  "last_ms": 1796205515148,
+  "sha256": "57276e3073b62355256185ab811464c3e5a597d1d527fc9fcee3d9717594e41c",
+  "ticks": 77544
+ },
+ "2026-12-02/MIDCPNIFTY": {
+  "day": "2026-12-02",
+  "first_ms": 1796183100770,
+  "index": "MIDCPNIFTY",
+  "last_ms": 1796205515151,
+  "sha256": "37d9028e03d714196ccd7b8a4fc6b4fb8fe2f8ac079e1122cc3d89986b0a0be3",
+  "ticks": 75244
+ },
+ "2026-12-02/NIFTY": {
+  "day": "2026-12-02",
+  "first_ms": 1796183100740,
+  "index": "NIFTY",
+  "last_ms": 1796205515084,
+  "sha256": "0fdc10dff7932dd36c026ef608e45265d0c86f968bd377e82bf8565e2688f825",
+  "ticks": 184356
+ },
+ "2026-12-02/NIFTYNXT50": {
+  "day": "2026-12-02",
+  "first_ms": 1796183100769,
+  "index": "NIFTYNXT50",
+  "last_ms": 1796205672188,
+  "sha256": "46e22852e5c2d8d274d74c98a27af1afb76f5929ceb4b64f51ff17df73f29a00",
+  "ticks": 85202
+ },
+ "2026-12-02/SENSEX": {
+  "day": "2026-12-02",
+  "first_ms": 1796183100747,
+  "index": "SENSEX",
+  "last_ms": 1796205597127,
+  "sha256": "441efbdaa63f2133065b9fd92298a7a42d4bec1185dea295d52ab26c57d4a8a1",
+  "ticks": 20147
  }
 }
